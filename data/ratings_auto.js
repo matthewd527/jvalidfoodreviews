@@ -7994,6 +7994,16 @@ window.RATINGS_AUTO = {
       "name": "Calabria Pizza",
       "videoId": "7713379213398641951",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "California Pizza Kitchen - Paramus",
+      "videoId": "7713741195037527327",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "The Capital Grille - Paramus",
+      "videoId": "7713718746011028767",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };

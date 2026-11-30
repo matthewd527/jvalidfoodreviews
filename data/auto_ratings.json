@@ -6333,5 +6333,19 @@
     "status": "no_scores",
     "items": [],
     "attempts": 1
+  },
+  "7713741195037527327": {
+    "name": "California Pizza Kitchen - Paramus",
+    "address": "1 Garden State Plaza Blvd, Paramus, NJ 07652, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7713718746011028767": {
+    "name": "The Capital Grille - Paramus",
+    "address": "1 Garden State Plaza Blvd, Paramus, NJ 07652, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
   }
 }
