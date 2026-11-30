@@ -8004,6 +8004,16 @@ window.RATINGS_AUTO = {
       "name": "The Capital Grille - Paramus",
       "videoId": "7713718746011028767",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Monroe",
+      "videoId": "7713856530109533471",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Westfield Garden State Plaza",
+      "videoId": "7713833592538844447",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
