@@ -8014,6 +8014,26 @@ window.RATINGS_AUTO = {
       "name": "Westfield Garden State Plaza",
       "videoId": "7713833592538844447",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Captain's Table",
+      "videoId": "7714175773027945758",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Leonardo's Italian Deli & Catering",
+      "videoId": "7714147789999066398",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Untagged off-menu spot",
+      "videoId": "7714116544074157343",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Monroe",
+      "videoId": "7713967238268701983",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
