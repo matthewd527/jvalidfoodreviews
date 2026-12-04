@@ -8029,6 +8029,11 @@ window.RATINGS_AUTO = {
       "name": "Monroe",
       "videoId": "7713967238268701983",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Wonder Nanuet",
+      "videoId": "7715468339543346462",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
