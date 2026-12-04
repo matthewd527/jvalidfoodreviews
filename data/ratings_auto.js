@@ -7981,11 +7981,6 @@ window.RATINGS_AUTO = {
       "why": "no numerical food score spoken on camera"
     },
     {
-      "name": "Untagged ice cream spot",
-      "videoId": "7712992503158295839",
-      "why": "no numerical food score spoken on camera"
-    },
-    {
       "name": "TFS Burger Works",
       "videoId": "7713415122714119455",
       "why": "no numerical food score spoken on camera"
