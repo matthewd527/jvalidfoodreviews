@@ -8034,6 +8034,21 @@ window.RATINGS_AUTO = {
       "name": "Wonder Nanuet",
       "videoId": "7715468339543346462",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Craft Taqueria",
+      "videoId": "7715682092444683551",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "McDonald's - Rt 46 E",
+      "videoId": "7715604409752784142",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Brokedown Palace",
+      "videoId": "7715593375839292703",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };

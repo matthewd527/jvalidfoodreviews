@@ -6396,5 +6396,26 @@
     "status": "no_scores",
     "items": [],
     "attempts": 1
+  },
+  "7715682092444683551": {
+    "name": "Craft Taqueria",
+    "address": "170 S Main St, New City, NY 10956, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7715604409752784142": {
+    "name": "McDonald's - Rt 46 E",
+    "address": "460 Rt 46 E, Fairfield, NJ 07004, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7715593375839292703": {
+    "name": "Brokedown Palace",
+    "address": "95 Mountainview Blvd, Wayne, NJ 07470, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
   }
 }
