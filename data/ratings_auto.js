@@ -8049,6 +8049,11 @@ window.RATINGS_AUTO = {
       "name": "Brokedown Palace",
       "videoId": "7715593375839292703",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Giovanni's Italian Deli",
+      "videoId": "7715938065759440158",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
