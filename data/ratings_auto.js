@@ -8059,6 +8059,11 @@ window.RATINGS_AUTO = {
       "name": "Booyah! Restaurant",
       "videoId": "7716011438954908942",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "River Road Hot Bagels",
+      "videoId": "7716250195419286814",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
