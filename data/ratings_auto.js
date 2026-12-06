@@ -8054,6 +8054,11 @@ window.RATINGS_AUTO = {
       "name": "Giovanni's Italian Deli",
       "videoId": "7715938065759440158",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Booyah! Restaurant",
+      "videoId": "7716011438954908942",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
