@@ -8064,6 +8064,16 @@ window.RATINGS_AUTO = {
       "name": "River Road Hot Bagels",
       "videoId": "7716250195419286814",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Fair Lawn",
+      "videoId": "7716406054795349261",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "The Mountain House",
+      "videoId": "7716376056730537229",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
