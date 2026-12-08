@@ -8079,6 +8079,11 @@ window.RATINGS_AUTO = {
       "name": "No. 1 Sushi",
       "videoId": "7716748127700585758",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Bagel Shack",
+      "videoId": "7716970627302706463",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
