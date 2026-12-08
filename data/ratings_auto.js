@@ -8074,6 +8074,11 @@ window.RATINGS_AUTO = {
       "name": "The Mountain House",
       "videoId": "7716376056730537229",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "No. 1 Sushi",
+      "videoId": "7716748127700585758",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
