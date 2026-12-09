@@ -8084,6 +8084,16 @@ window.RATINGS_AUTO = {
       "name": "Bagel Shack",
       "videoId": "7716970627302706463",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Jumbo King Burger",
+      "videoId": "7717127702913895710",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Buffalo Wild Wings",
+      "videoId": "7717124098622541087",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
