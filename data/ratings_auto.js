@@ -8094,6 +8094,21 @@ window.RATINGS_AUTO = {
       "name": "Buffalo Wild Wings",
       "videoId": "7717124098622541087",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Golf Lounge 18",
+      "videoId": "7717485971788320030",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Jumbo Burger",
+      "videoId": "7717424178776804638",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Patsy's Pizzeria",
+      "videoId": "7717418667973119262",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
