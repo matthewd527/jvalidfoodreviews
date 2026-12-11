@@ -6501,5 +6501,26 @@
     "status": "no_scores",
     "items": [],
     "attempts": 1
+  },
+  "7717907119898365198": {
+    "name": "New City",
+    "address": "New York, United States",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7717902933966277919": {
+    "name": "Rocco's Family Restaurant",
+    "address": "170 S Main St, New City, NY 10956, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7717798541929794846": {
+    "name": "the Perk House Coffee co.",
+    "address": "60 Dutch Hill Rd, Orangeburg, NY 10962, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
   }
 }

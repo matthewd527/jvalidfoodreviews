@@ -8109,6 +8109,21 @@ window.RATINGS_AUTO = {
       "name": "Patsy's Pizzeria",
       "videoId": "7717418667973119262",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "New City",
+      "videoId": "7717907119898365198",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Rocco's Family Restaurant",
+      "videoId": "7717902933966277919",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "the Perk House Coffee co.",
+      "videoId": "7717798541929794846",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
