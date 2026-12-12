@@ -8129,6 +8129,11 @@ window.RATINGS_AUTO = {
       "name": "Kimchi Smoke",
       "videoId": "7718228587236707614",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "First Watch - The Shoppes at DePiero Farm",
+      "videoId": "7718526211898543391",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
