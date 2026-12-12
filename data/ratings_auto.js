@@ -8124,6 +8124,11 @@ window.RATINGS_AUTO = {
       "name": "the Perk House Coffee co.",
       "videoId": "7717798541929794846",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Kimchi Smoke",
+      "videoId": "7718228587236707614",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
