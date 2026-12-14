@@ -6536,5 +6536,19 @@
     "status": "no_scores",
     "items": [],
     "attempts": 1
+  },
+  "7719010696809172255": {
+    "name": "Menlo Park Mall",
+    "address": "55 Parsonage Rd, Edison, NJ 08837, United States",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
+  },
+  "7718953663212850462": {
+    "name": "Wu's Fish House \u5434\u6c0f\u9c7c\u6c64 \u2013 WUVA Hibachi Bowls",
+    "address": "Located above Mango Mango, the 2nd floor, 1783 Lincoln Hwy Ste 201, Edison, NJ 08817, USA",
+    "status": "no_scores",
+    "items": [],
+    "attempts": 1
   }
 }

@@ -8129,6 +8129,16 @@ window.RATINGS_AUTO = {
       "name": "First Watch - The Shoppes at DePiero Farm",
       "videoId": "7718526211898543391",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Menlo Park Mall",
+      "videoId": "7719010696809172255",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Wu's Fish House \u5434\u6c0f\u9c7c\u6c64 \u2013 WUVA Hibachi Bowls",
+      "videoId": "7718953663212850462",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
