@@ -8139,6 +8139,11 @@ window.RATINGS_AUTO = {
       "name": "Wu's Fish House \u5434\u6c0f\u9c7c\u6c64 \u2013 WUVA Hibachi Bowls",
       "videoId": "7718953663212850462",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Kumo Sushi and Lounge New City",
+      "videoId": "7719257043202362655",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
