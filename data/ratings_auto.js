@@ -6187,6 +6187,32 @@ window.RATINGS_AUTO = {
       ],
       "verified": "auto",
       "auto": true
+    },
+    {
+      "n": null,
+      "name": "Clifton Buffet",
+      "place": "79 Ackerman Ave",
+      "address": "79 Ackerman Ave, Clifton, NJ 07011, USA",
+      "score": 1.0,
+      "tier": "rough",
+      "overall": null,
+      "items": [
+        {
+          "item": "Spoken score",
+          "score": 2.0
+        },
+        {
+          "item": "Spoken score",
+          "score": 0.0
+        }
+      ],
+      "posted": null,
+      "videoId": "7720000480805408031",
+      "caveats": [
+        "Scored automatically from the video's own transcript."
+      ],
+      "verified": "auto",
+      "auto": true
     }
   ],
   "unscored": [
@@ -8143,6 +8169,11 @@ window.RATINGS_AUTO = {
     {
       "name": "Kumo Sushi and Lounge New City",
       "videoId": "7719257043202362655",
+      "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Biggie's",
+      "videoId": "7720009941532052767",
       "why": "no numerical food score spoken on camera"
     }
   ]
