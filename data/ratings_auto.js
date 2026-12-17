@@ -7999,11 +7999,6 @@ window.RATINGS_AUTO = {
       "why": "no numerical food score spoken on camera"
     },
     {
-      "name": "Bagel Train",
-      "videoId": "7711495440734145822",
-      "why": "no numerical food score spoken on camera"
-    },
-    {
       "name": "The Best Diner - Family Restaurant",
       "videoId": "7711482433773866271",
       "why": "no numerical food score spoken on camera"
