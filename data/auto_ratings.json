@@ -6580,5 +6580,17 @@
       }
     ],
     "attempts": 1
+  },
+  "7720049420921736478": {
+    "name": "Grand Buffet",
+    "address": "875 NJ-17, Ramsey, NJ 07446, USA",
+    "status": "scored",
+    "items": [
+      {
+        "item": "Spoken score",
+        "score": 3.3
+      }
+    ],
+    "attempts": 1
   }
 }

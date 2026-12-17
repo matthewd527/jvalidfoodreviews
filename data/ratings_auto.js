@@ -6213,6 +6213,28 @@ window.RATINGS_AUTO = {
       ],
       "verified": "auto",
       "auto": true
+    },
+    {
+      "n": null,
+      "name": "Grand Buffet",
+      "place": "875 NJ-17",
+      "address": "875 NJ-17, Ramsey, NJ 07446, USA",
+      "score": 3.3,
+      "tier": "fine",
+      "overall": null,
+      "items": [
+        {
+          "item": "Spoken score",
+          "score": 3.3
+        }
+      ],
+      "posted": null,
+      "videoId": "7720049420921736478",
+      "caveats": [
+        "Scored automatically from the video's own transcript."
+      ],
+      "verified": "auto",
+      "auto": true
     }
   ],
   "unscored": [
