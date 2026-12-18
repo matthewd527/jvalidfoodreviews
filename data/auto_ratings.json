@@ -6592,5 +6592,17 @@
       }
     ],
     "attempts": 1
+  },
+  "7720480444487093535": {
+    "name": "White Plains Coach Diner",
+    "address": "50 Westchester Ave, White Plains, NY 10601, USA",
+    "status": "scored",
+    "items": [
+      {
+        "item": "Spoken score",
+        "score": 1.0
+      }
+    ],
+    "attempts": 1
   }
 }
