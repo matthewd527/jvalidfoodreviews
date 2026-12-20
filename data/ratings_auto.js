@@ -8214,6 +8214,11 @@ window.RATINGS_AUTO = {
       "name": "Biggie's",
       "videoId": "7720009941532052767",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Sakana",
+      "videoId": "7721455445369457951",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
