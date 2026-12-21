@@ -8219,6 +8219,11 @@ window.RATINGS_AUTO = {
       "name": "Sakana",
       "videoId": "7721455445369457951",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Pompton Queen Diner & Restaurant",
+      "videoId": "7721632372579486989",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
