@@ -8224,6 +8224,11 @@ window.RATINGS_AUTO = {
       "name": "Pompton Queen Diner & Restaurant",
       "videoId": "7721632372579486989",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Sakana AYCE & Japanese Cuisine",
+      "videoId": "7721876967519161613",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
