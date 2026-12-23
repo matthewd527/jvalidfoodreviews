@@ -6257,6 +6257,32 @@ window.RATINGS_AUTO = {
       ],
       "verified": "auto",
       "auto": true
+    },
+    {
+      "n": null,
+      "name": "Tom Sawyer Diner",
+      "place": "98 E Ridgewood Ave",
+      "address": "98 E Ridgewood Ave, Paramus, NJ 07652, USA",
+      "score": 3.95,
+      "tier": "fine",
+      "overall": null,
+      "items": [
+        {
+          "item": "Spoken score",
+          "score": 5.0
+        },
+        {
+          "item": "Spoken score",
+          "score": 2.9
+        }
+      ],
+      "posted": null,
+      "videoId": "7722226124939398431",
+      "caveats": [
+        "Scored automatically from the video's own transcript."
+      ],
+      "verified": "auto",
+      "auto": true
     }
   ],
   "unscored": [

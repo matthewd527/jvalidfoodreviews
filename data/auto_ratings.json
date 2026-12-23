@@ -6625,5 +6625,21 @@
     "status": "no_scores",
     "items": [],
     "attempts": 1
+  },
+  "7722226124939398431": {
+    "name": "Tom Sawyer Diner",
+    "address": "98 E Ridgewood Ave, Paramus, NJ 07652, USA",
+    "status": "scored",
+    "items": [
+      {
+        "item": "Spoken score",
+        "score": 2.9
+      },
+      {
+        "item": "Spoken score",
+        "score": 5.0
+      }
+    ],
+    "attempts": 1
   }
 }
