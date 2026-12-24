@@ -8255,6 +8255,11 @@ window.RATINGS_AUTO = {
       "name": "Sakana AYCE & Japanese Cuisine",
       "videoId": "7721876967519161613",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Shinjuku Station Revolving Sushi Bar",
+      "videoId": "7722617747384896799",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
