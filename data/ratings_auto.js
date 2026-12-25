@@ -8265,6 +8265,11 @@ window.RATINGS_AUTO = {
       "name": "The Ridge Diner",
       "videoId": "7722986452685999391",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Fortune garden",
+      "videoId": "7723108308323732749",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
