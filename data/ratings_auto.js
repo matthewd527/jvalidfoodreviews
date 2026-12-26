@@ -8270,6 +8270,11 @@ window.RATINGS_AUTO = {
       "name": "Fortune garden",
       "videoId": "7723108308323732749",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Red Lobster - Paramus",
+      "videoId": "7723493700562668830",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
