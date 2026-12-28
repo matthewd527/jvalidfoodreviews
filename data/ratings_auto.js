@@ -8275,6 +8275,11 @@ window.RATINGS_AUTO = {
       "name": "Red Lobster - Paramus",
       "videoId": "7723493700562668830",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Kiryas Joel",
+      "videoId": "7724106043508149535",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
