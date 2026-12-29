@@ -8280,6 +8280,11 @@ window.RATINGS_AUTO = {
       "name": "Kiryas Joel",
       "videoId": "7724106043508149535",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "Sakura Sushi",
+      "videoId": "7724554918379441438",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
