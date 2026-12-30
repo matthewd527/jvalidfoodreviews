@@ -8285,6 +8285,11 @@ window.RATINGS_AUTO = {
       "name": "Sakura Sushi",
       "videoId": "7724554918379441438",
       "why": "no numerical food score spoken on camera"
+    },
+    {
+      "name": "1950 Originals",
+      "videoId": "7725241544365575454",
+      "why": "no numerical food score spoken on camera"
     }
   ]
 };
